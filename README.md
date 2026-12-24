@@ -10,6 +10,8 @@ rolled back to the truck in the state it left it: money, upgrades, items,
 health and level number. Starting again generates a new random map — a clean
 retry of the level, not a lost run.
 
+> Get it on Thunderstore: [0n26/TruckRetry](https://thunderstore.io/c/repo/p/0n26/TruckRetry/)
+>
 > Русская версия: [README.ru.md](https://github.com/0n26/TruckRetry/blob/main/README.ru.md)
 
 ## Features

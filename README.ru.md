@@ -1,6 +1,8 @@
 # TruckRetry — мод для R.E.P.O.
 
 > English version: [README.md](README.md)
+>
+> Скачать на Thunderstore: [0n26/TruckRetry](https://thunderstore.io/c/repo/p/0n26/TruckRetry/)
 
 При полной смерти команды на уровне: **арена пропускается**, сохранение не
 удаляется и не перезаписывается проваленной попыткой, вся команда откатывается
