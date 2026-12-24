@@ -48,7 +48,7 @@ dependency. Only the host needs it enabled.
 2. Launch the game once so BepInEx creates its folders, then close it.
 3. Put `TruckRetry.dll` into `BepInEx/plugins/`.
 4. Launch the game and check `BepInEx/LogOutput.log` for
-   `[TruckRetry] TruckRetry v0.2.2 loaded` and `API check OK` lines with no
+   `[TruckRetry] TruckRetry v0.2.3 loaded` and `API check OK` lines with no
    `MISSING`.
 
 > **Important:** make sure `HideManagerGameObject = true` is set under
@@ -83,12 +83,12 @@ Back up your saves folder before the first test, just in case:
 
 ## Known limitations
 
-- **Multiplayer client sync is not live-tested yet.** The rollback is
-  designed for it (host sends the same `UpdateLevelRPC` the game uses to sync
-  level changes, after clearing buffered RPCs), and the host side is verified
-  in a multiplayer-mode lobby, but a wipe with a real second player without
-  the mod has not been tested. If you try it, a report with the host's
-  `LogOutput.log` is very welcome.
+- **Multiplayer rollback is verified in live co-op**: with the mod only on
+  the host, a second player without the mod joined the lobby, the team wiped
+  on a run level, rolled back to the truck together and started the next
+  level together (game v0.5.4). Client-side health/item state after the
+  rollback is not visible in the host log, so if something looks off on a
+  client, a report with the host's `LogOutput.log` is very welcome.
 - Death in the shop or the truck follows the vanilla flow (no rollback), but
   save deletion is still blocked.
 - On the very first level of a brand-new run there may be no checkpoint yet;

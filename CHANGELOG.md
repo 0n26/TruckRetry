@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.3 — 2026-12-24
+
+- Multiplayer rollback verified in live co-op (game v0.5.4): with the mod
+  only on the host, a second player without the mod joined the lobby, the
+  team wiped on Museum (levelsCompleted=3), rolled back to the truck
+  (checkpoint restored from the 4-file backup, clients synced via
+  `UpdateLevelRPC`) and started the next level (Manor) together with a new
+  checkpoint captured. All 21 startup API checks OK.
+- Documentation update only: README no longer says multiplayer client sync
+  is untested. No code changes besides the version number.
+
 ## 0.2.2 — 2026-12-24
 
 Second live test: two wipes in a row, both rolled back to the truck, the

@@ -22,7 +22,7 @@ public class TruckRetry : BaseUnityPlugin
 {
     public const string PluginGuid = "0n26.TruckRetry";
     public const string PluginName = "TruckRetry";
-    public const string PluginVersion = "0.2.2";
+    public const string PluginVersion = "0.2.3";
 
     internal static TruckRetry Instance { get; private set; } = null!;
     internal new static ManualLogSource Logger => Instance._logger;

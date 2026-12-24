@@ -1,6 +1,6 @@
 {
   "name": "TruckRetry",
-  "version_number": "0.2.2",
+  "version_number": "0.2.3",
   "website_url": "https://github.com/0n26/TruckRetry",
   "description": "Team wipe skips the arena: the save is kept and the team rolls back to the truck for a retry on a new random map. Host only.",
   "dependencies": [
