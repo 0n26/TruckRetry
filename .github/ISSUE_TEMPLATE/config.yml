@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: TruckRetry on Thunderstore
+    url: https://thunderstore.io/c/repo/p/0n26/TruckRetry/
+    about: Download the latest version before reporting — your bug may already be fixed.
+  - name: README — config, compatibility and known limitations
+    url: https://github.com/0n26/TruckRetry#readme
+    about: Installation, config options, conflicts with other save mods and known limitations. Please check here first — your question may already be answered.

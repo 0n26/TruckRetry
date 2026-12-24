@@ -129,10 +129,12 @@ No game files are included in this repository; game references come from the
 
 ## Bug reports
 
-Open an issue on GitHub and attach `BepInEx/LogOutput.log` from the session
-where it broke. The `[TruckRetry]` lines show exactly which step failed.
-Please mention your game version, whether you were host, and which other
-save/death mods were installed.
+Use the [issue forms](https://github.com/0n26/TruckRetry/issues/new/choose) —
+the bug report form asks for the mod/game versions, your role, what
+happened on the wipe, other save/death mods, and the host's
+`BepInEx/LogOutput.log` from the session where it broke. The `[TruckRetry]`
+lines show exactly which step failed. Feature ideas go through the feature
+request form.
 
 ## License
 

@@ -1,0 +1,100 @@
+name: Bug report
+description: The rollback, save protection or rerun did not work as expected. The host log is the most valuable part.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! TruckRetry is host-only, so the **host's**
+        `BepInEx/LogOutput.log` from the session where it broke is what
+        pinpoints the failing step — the `[TruckRetry]` lines narrate the
+        whole rollback.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      description: Version of TruckRetry on the host (shown in the log as `[TruckRetry] TruckRetry v... loaded`, or in your mod manager).
+      placeholder: "e.g. 0.2.3"
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: Game version
+      description: R.E.P.O. version (main menu corner, or `Game version=` in the log).
+      placeholder: "e.g. 0.5.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      description: The mod only needs to be installed on the host. Whose perspective is this report from?
+      options:
+        - Host (mod installed on my PC)
+        - Singleplayer
+        - Client (joined a host who has the mod)
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened on the wipe?
+      description: |
+        What went wrong — arena still happened, save was deleted or
+        overwritten, team did not return to the truck, money/items/health
+        were wrong after the rollback, the rerun started on the wrong level
+        number, a client got stuck, etc. Mention the level and
+        levelsCompleted if you know them.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Normally - arena skipped, save kept, whole team back in the truck with the state from when it left, rerun on a new random map at the same level number.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: From starting the run to the problem, in order. Mention whether it was the first wipe of the run or a repeated one, and whether anyone joined late.
+      placeholder: |
+        1. Hosted a private lobby, loaded save at level 3
+        2. Started the level from the truck
+        3. Whole team died
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods installed
+      description: List other mods on the host, especially save/death mods (No Save Delete, SaveKeeper, SaveGuardian, JustRetry and similar hook the same places and fight TruckRetry). Write "none" if vanilla besides this mod.
+    validations:
+      required: true
+  - type: textarea
+    id: host-log
+    attributes:
+      label: Host log (LogOutput.log)
+      description: |
+        Attach the host's `BepInEx/LogOutput.log` from the session where it
+        broke — drag the file into this box, or paste the relevant part.
+        The `[TruckRetry]` lines (API check, checkpoint captured, TEAM WIPE,
+        restore, UpdateLevelRPC) show exactly which step failed.
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting
+      options:
+        - label: I attached or pasted the host's LogOutput.log (or explained why I cannot)
+          required: true
+        - label: The host has HideManagerGameObject = true in BepInEx.cfg (without it the plugin loads but does nothing)
+          required: true
+        - label: No other save/death mod is installed alongside TruckRetry (or I listed it above)
+          required: true
